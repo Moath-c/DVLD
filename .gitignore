@@ -1,0 +1,26 @@
+# Visual Studio and MSBuild
+.vs/
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.DotSettings.user
+
+# Local secrets, personal configuration, and generated data
+.env
+.env.*
+*.ConnectionStrings.local.config
+*.pfx
+*.p12
+*.pem
+*.bak
+*.bacpac
+*.mdf
+*.ldf
+*.rdl.data
+artifacts/
+exports/
